@@ -33,6 +33,10 @@ jobs:
     steps:
       - name: Checkout Source Code
         uses: actions/checkout@v4
+      - name: Semgrep SAST (Python)
+        run: |
+          pip install semgrep
+          semgrep --config p/python --error app/
       - name: Run Trivy Filesystem & Misconfig Audit
         uses: aquasecurity/trivy-action@v0.36.0
         with:
