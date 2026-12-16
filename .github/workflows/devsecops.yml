@@ -79,7 +79,7 @@ jobs:
           exit-code: '1'
       - name: Upload SARIF to GitHub Security
         if: always()
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: trivy-image-report.sarif
       - name: Archive Trivy Image Reports
