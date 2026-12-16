@@ -75,7 +75,6 @@ jobs:
           format: 'json'
           output: 'trivy-image-report.json'
           severity: 'HIGH,CRITICAL'
-          ignore-unfixed: true
           exit-code: '1'
       - name: Upload SARIF to GitHub Security
         if: always()
